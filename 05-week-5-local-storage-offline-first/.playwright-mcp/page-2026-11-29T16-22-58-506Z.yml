@@ -1,0 +1,17 @@
+- generic [ref=f1e5]:
+  - generic:
+    - generic:
+      - group:
+        - generic:
+          - generic:
+            - heading "Offline Notes" [level=2] [ref=f1e22]
+            - generic [ref=f1e23]: Catatan belum tersinkron 1
+            - button "Posts (cache-first)" [ref=f1e24]
+            - button "Sinkronkan" [ref=f1e25]
+            - button "Pengaturan" [ref=f1e26]
+          - generic:
+            - group:
+              - button "Belanja mingguan" [ref=f1e27]:
+                - checkbox "belum tersinkron" [ref=f1e28]
+                - button [ref=f1e29]
+          - button [active] [ref=f1e30]

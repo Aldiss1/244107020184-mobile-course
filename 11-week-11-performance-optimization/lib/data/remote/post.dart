@@ -1,0 +1,18 @@
+class Post {
+  const Post({required this.id, required this.title, required this.body});
+
+  final int id;
+  final String title;
+  final String body;
+
+  /// URL thumbnail berukuran kecil (bukan full-res) agar biaya decode murah.
+  String get thumbnailUrl => 'https://picsum.photos/seed/$id/200/200';
+
+  factory Post.fromJson(Map<String, dynamic> json) => Post(
+        id: (json['id'] as num).toInt(),
+        title: json['title'] as String? ?? '',
+        body: json['body'] as String? ?? '',
+      );
+
+  Map<String, dynamic> toJson() => {'id': id, 'title': title, 'body': body};
+}

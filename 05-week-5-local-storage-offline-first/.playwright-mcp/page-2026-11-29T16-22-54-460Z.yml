@@ -1,0 +1,9 @@
+- group "Dismiss" [ref=f1e13]:
+  - generic [ref=f1e14]:
+    - alertdialog:
+      - generic [ref=f1e15]: Catatan baru
+      - generic:
+        - textbox "Judul" [active] [ref=f1e17]
+        - textbox "Isi catatan" [ref=f1e19]
+      - button "Batal" [ref=f1e20]
+      - button "Simpan" [ref=f1e21]
